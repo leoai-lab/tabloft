@@ -1,13 +1,15 @@
 # TabLoft
 
-> 一个苹果风格、隐私优先的 Chrome 新标签页工作台。<br>
+[简体中文](#简体中文) | [English](#english)
+
+> 一个苹果风格、隐私优先的 Chrome 新标签页工作台。  
 > An Apple-inspired, privacy-first Chrome new tab workspace.
 
-TabLoft replaces the default Chrome new tab page with a cleaner place to see, sort, and act on the tabs you already have open.
+TabLoft helps heavy tab users turn a crowded browser session into a calm, local-only dashboard for open tabs, favorite shortcuts, duplicate cleanup, pinned tabs, and saved-for-later links.
 
 ![TabLoft preview](screenshots/tabloft-preview.png)
 
-## 中文介绍
+## 简体中文
 
 TabLoft 是一个为重度标签页用户设计的新标签页扩展。它不做复杂的云同步，也不把你的浏览数据发到服务器，而是把当前浏览器里的标签、收藏入口、稍后处理和重复标签整理在一个更安静的界面里。
 
@@ -31,7 +33,7 @@ TabLoft 是一个为重度标签页用户设计的新标签页扩展。它不做
 - 中文 / English 语言设置
 - 本地存储，无账号、无服务端、无分析追踪
 
-### 安装方式
+### 本地安装
 
 1. 下载或克隆这个仓库。
 2. 打开 Chrome，进入 `chrome://extensions`。
@@ -41,15 +43,17 @@ TabLoft 是一个为重度标签页用户设计的新标签页扩展。它不做
 
 ### 隐私说明
 
-TabLoft 只使用 Chrome 扩展 API 在本机读取和管理标签页。收藏入口、稍后处理、昵称、语言和固定状态都保存在 `chrome.storage.local`。当前版本没有账号系统、没有服务器、没有分析统计、没有远程脚本，也不会调用第三方 favicon 服务。
+TabLoft 只使用 Chrome 扩展 API 在本机读取和管理标签页。收藏入口、稍后处理、昵称、语言和固定状态都保存在 `chrome.storage.local`。
 
-完整说明见 [PRIVACY.md](PRIVACY.md)。
+当前版本没有账号系统、没有服务器、没有分析统计、没有远程脚本，也不会调用第三方 favicon 服务。完整说明见 [PRIVACY.md](PRIVACY.md)。
 
 ### 致谢
 
 TabLoft 基于 Zara Zhang 的开源项目 [Tab Out](https://github.com/zarazhangrui/tab-out) 二次开发。原项目采用 MIT License，TabLoft 保留原始许可声明，并在 [NOTICE.md](NOTICE.md) 中明确说明来源和致谢。
 
 感谢 Zara 把 Tab Out 开源出来，让这个方向可以继续被探索。
+
+[Back to top](#tabloft)
 
 ## English
 
@@ -86,15 +90,17 @@ TabLoft is a Chrome new tab extension for people who live in too many tabs. It g
 
 ### Privacy
 
-TabLoft uses Chrome extension APIs to read and manage tabs locally. Favorites, saved links, language, nickname, and pinned states are stored in `chrome.storage.local`. The current version has no account system, no backend, no analytics, no remote scripts, and no third-party favicon API calls.
+TabLoft uses Chrome extension APIs to read and manage tabs locally. Favorites, saved links, language, nickname, and pinned states are stored in `chrome.storage.local`.
 
-Read more in [PRIVACY.md](PRIVACY.md).
+The current version has no account system, no backend, no analytics, no remote scripts, and no third-party favicon API calls. Read more in [PRIVACY.md](PRIVACY.md).
 
 ### Attribution
 
 TabLoft is a derivative work based on [Tab Out](https://github.com/zarazhangrui/tab-out) by Zara Zhang. The original project is licensed under MIT. This project preserves the original license notice and includes explicit attribution in [NOTICE.md](NOTICE.md).
 
 Thank you to Zara for making Tab Out open source.
+
+[Back to top](#tabloft)
 
 ## Roadmap
 
