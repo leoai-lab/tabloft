@@ -1,13 +1,16 @@
 {
   "manifest_version": 3,
-  "name": "Tab Out",
+  "name": "TabLoft",
   "version": "1.0.0",
-  "description": "Keep tabs on your tabs. New tab page that groups your open tabs by domain and lets you close them with style.",
-  "permissions": ["tabs", "activeTab", "storage"],
+  "description": "A privacy-first new tab dashboard for favorites, grouped tabs, duplicate cleanup, and saved-for-later links.",
+  "permissions": ["tabs", "activeTab", "storage", "favicon"],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; connect-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+  },
   "chrome_url_overrides": { "newtab": "index.html" },
   "background": { "service_worker": "background.js" },
   "action": {
-    "default_title": "Tab Out",
+    "default_title": "TabLoft",
     "default_icon": {
       "16": "icons/icon16.png",
       "48": "icons/icon48.png"
